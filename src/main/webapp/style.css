@@ -1,0 +1,107 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 18 Mar 2026, 12:17:43 am
+    Author     : krish
+*/
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Title */
+.title {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+/* Glass Container */
+.container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    text-align: center;
+    color: white;
+}
+
+/* Animation */
+.animate {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating Inputs */
+.input-box {
+    position: relative;
+    margin: 20px 0;
+}
+
+.input-box input {
+    width: 90%;
+    padding: 12px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    color: white;
+    outline: none;
+}
+
+.input-box label {
+    position: absolute;
+    left: 5%;
+    top: 12px;
+    color: #ddd;
+    transition: 0.3s;
+}
+
+/* Floating effect */
+.input-box input:focus + label,
+.input-box input:valid + label {
+    top: -10px;
+    font-size: 12px;
+    color: #00f2fe;
+}
+
+/* Button */
+button {
+    width: 95%;
+    padding: 12px;
+    background: #00f2fe;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4facfe;
+    transform: scale(1.05);
+}
+
+/* Links */
+a {
+    color: #00f2fe;
+    text-decoration: none;
+}
